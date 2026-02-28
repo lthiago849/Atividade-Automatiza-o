@@ -9,7 +9,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE_NAME: ghcr.io/${{ github.repository }}/minha-api
+  IMAGE_NAME: ghcr.io/lthiago849/atividade-automatiza-o/minha-api
 
 jobs:
   build_test_push:
